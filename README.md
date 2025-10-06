@@ -15,6 +15,8 @@ When using JSM, a portal-only customer should also trigger following events:
 - `avi:jira:deleted:user`:
     - when portal-only customer is being deleted through [admin.atlassian.com](https://admin.atlassian.com) (Apps > Sites > given site > Jira Service Management > Portal only customers).
 
+If above events are not suited for portal-only customers, then an alternative events for portal-only customers should exists.
+
 ## How to reproduce
 
 Setup:
