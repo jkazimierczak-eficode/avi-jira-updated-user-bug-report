@@ -1,0 +1,25 @@
+modules:
+  trigger:
+    - key: user-trigger
+      function: main
+      events:
+        - avi:jira:created:user
+        - avi:jira:updated:user
+        - avi:jira:deleted:user
+      filter:
+        ignoreSelf: false
+
+  function:
+    - key: main
+      handler: index.run
+
+permissions:
+  scopes:
+    - read:jira-user
+
+app:
+  runtime:
+    name: nodejs22.x
+    memoryMB: 256
+    architecture: arm64
+  id: ari:cloud:ecosystem::app/f71fb0c7-35c0-437f-a9d0-bd199d4f186b
