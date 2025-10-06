@@ -1,5 +1,7 @@
 # `avi:jira:updated:user` is not triggered
 
+Used with `@forge/cli 12.6.1`.
+
 ## Issue
 
 When using JSM & having portal-only customers, only `avi:jira:created:user` is triggered.
