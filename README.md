@@ -1,5 +1,9 @@
 # `avi:jira:updated:user` is not triggered
 
+Turned out to be an actual but, new report creatd here: https://jira.atlassian.com/browse/ECO-1112
+
+---
+
 Used with `@forge/cli 12.6.1`.
 
 ## Issue
